@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Soft Klinik</title>
+  <desc id="desc">Digital solutions. Thoughtfully engineered. A navy and blue banner for Soft Klinik.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081a3d"/>
+      <stop offset="1" stop-color="#103d80"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42baff"/>
+      <stop offset="1" stop-color="#1676f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#background)"/>
+  <g fill="none" stroke="#6abaff" stroke-opacity=".12">
+    <circle cx="1100" cy="170" r="230"/>
+    <circle cx="1100" cy="170" r="170"/>
+    <circle cx="1100" cy="170" r="110"/>
+    <path d="M800 0v360M920 0v360M1040 0v360M1160 0v360M760 60h440M760 180h440M760 300h440"/>
+  </g>
+  <rect x="64" y="68" width="44" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="144" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5">Soft Klinik</text>
+  <text x="67" y="199" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="26">Digital solutions. Thoughtfully engineered.</text>
+  <text x="67" y="282" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">WEB DEVELOPMENT / SOFTWARE / AI</text>
+  <g transform="translate(940 112)" fill="none" stroke="url(#accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m28 25-40 43 40 43M104 25l40 43-40 43M80 8 53 128"/>
+  </g>
+</svg>
